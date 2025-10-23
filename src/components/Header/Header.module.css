@@ -1,0 +1,33 @@
+.hide {
+  animation: hide-header var(--animation-duration)
+    cubic-bezier(0.18, 0.89, 0.32, 1.28) forwards;
+}
+
+.title {
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+}
+
+@media (width < 600px) {
+  .title {
+    line-height: 1.5;
+    margin-top: 2rem;
+  }
+}
+
+@keyframes hide-header {
+  0% {
+    scale: 1;
+    filter: blur(0);
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    scale: 0.55;
+    filter: blur(5px);
+    display: none;
+  }
+}

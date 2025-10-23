@@ -1,0 +1,77 @@
+.windDisplay {
+  background-color: var(--tertiary-color);
+  /*   width: 33%;
+ */
+  aspect-ratio: 1;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  gap: 0rem;
+}
+
+.windDisplay h3 {
+  margin: 0;
+}
+
+.cardinalPoint {
+  margin: 0;
+  text-align: center;
+  width: 100%;
+  font-size: 0.65rem;
+}
+
+.indicatorContainer {
+  aspect-ratio: 1;
+  border: 2px solid var(--secondary-color);
+  border-radius: 50%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  width: 70%;
+  margin: 0 auto;
+}
+
+.indicatorContainer::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 0.4rem solid transparent;
+  border-right: 0.4rem solid transparent;
+  border-bottom: 0.5rem solid var(--secondary-color);
+  position: absolute;
+  top: -0.5rem;
+}
+
+.indicator {
+  width: 70%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  margin: 0 auto;
+  background: var(--secondary-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.5s ease-in-out;
+}
+
+.arrow {
+  width: 4px;
+  height: 75%;
+  background-color: var(--tertiary-color);
+  position: relative;
+}
+
+.arrow::before {
+  content: "";
+  width: 15px;
+  height: 15px;
+  border: 4px solid var(--tertiary-color);
+  border-left: 0;
+  border-top: 0;
+  transform: rotate(225deg) translate(4px, -4px);
+  position: absolute;
+}

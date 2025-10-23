@@ -1,0 +1,23 @@
+.cityDisplay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  font-family: var(--dot);
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 9999px;
+  /* max-width: var(--matrix-size); */
+  margin: 0 auto;
+  position: relative;
+  width: fit-content;
+}
+
+.name {
+  font-size: 0.75rem;
+}
+
+.icon {
+  fill: var(--accent-color);
+}

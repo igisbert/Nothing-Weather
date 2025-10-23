@@ -1,0 +1,57 @@
+:root {
+  --primary-color: #000;
+  --secondary-color: #e7e9e9;
+  --tertiary-color: #393c3e;
+  --accent-color: #d71921;
+  --dot: "Nothing";
+  --max-width: 800px;
+  --header-height: 100px;
+  --animation-duration: 1s;
+  --matrix-size: 300px;
+  --mobile-breakpoint: 600px;
+}
+
+@font-face {
+  font-family: "Nothing";
+  src: url("/ndot-45-inspired-by-nothing.otf");
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  font-family: var(--dot);
+}
+
+header {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  /* max-width: var(--max-width); */
+  margin: 0 auto;
+  height: var(--header-height);
+  font-family: var(--dot);
+}
+
+main {
+  padding: 0 1rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  /* min-height: calc(100vh - var(--header-height)); */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}

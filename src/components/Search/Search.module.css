@@ -1,0 +1,106 @@
+.form {
+  display: flex;
+  width: 100%;
+  gap: 1rem;
+  color: var(--secondary-color);
+  font-family: var(--dot);
+  max-width: var(--max-width);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 1rem;
+}
+
+.search {
+  padding: 1rem;
+  font-size: 1em;
+  color: var(--secondary-color);
+  background-color: transparent;
+  cursor: pointer;
+  width: 100%;
+  flex-grow: 1;
+  border: 0.6rem dotted var(--secondary-color);
+  transition: border-color 0.25s;
+  font-family: inherit;
+  caret-color: var(--accent-color);
+}
+
+.search:-webkit-autofill,
+.search:-webkit-autofill:hover,
+.search:-webkit-autofill:focus,
+.search:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px transparent inset !important;
+  -webkit-text-fill-color: var(--secondary-color) !important;
+  transition: background-color 5000s ease-in-out 0s;
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+  font-family: inherit;
+  background-color: var(--secondary-color);
+}
+
+.search:focus,
+.search:focus-visible {
+  outline: 0px;
+  border-color: var(--accent-color);
+}
+
+.search::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+.button {
+  border-radius: 5rem;
+  border: 4px solid var(--secondary-color);
+  padding: 1rem;
+  font-size: 1.2rem;
+  font-family: inherit;
+  background-color: var(--secondary-color);
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+.buttonIcon {
+  display: none;
+}
+
+button:hover {
+  border-color: var(--accent-color);
+}
+button:focus,
+button:focus-visible {
+  outline: 0px;
+}
+
+.hidden {
+  animation: move calc(var(--animation-duration) / 2) ease-in-out forwards;
+}
+
+@keyframes move {
+  from {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  to {
+    top: 1rem;
+    transform: translateY(0);
+  }
+}
+
+@media (width < 600px) {
+  .button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 75px;
+  }
+
+  .buttonText {
+    display: none;
+  }
+
+  .buttonIcon {
+    display: block;
+    aspect-ratio: 1;
+  }
+}
